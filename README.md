@@ -61,7 +61,7 @@ VisionFlow Studio는 화면 선택부터 대상 인식, 조건·반복 설정, �
 | [**hayday-bot**](https://github.com/ko9ma7/hayday-bot) | 🌾 #1 Free Hay Day Bot & Auto-Farming Tool for LDPlayer 9. Fully automatic wheat farming, harves… | **11** | — |
 | [**melon_cancel_ticketing_auto**](https://github.com/ko9ma7/melon_cancel_ticketing_auto) | 멜론 취소 티켓팅 자동화 (취켓팅) | **9** | — |
 | [**YoloMacro-Distribution**](https://github.com/ko9ma7/YoloMacro-Distribution) | Official VisionFlow Studio releases, signed activation policies, documentation, and legacy Yolo… | **8** | HTML |
-| [**korean-tts-skill**](https://github.com/ko9ma7/korean-tts-skill) | 한국어 영상 원고를 화면 자막과 TTS 대본으로 나눠주는 AI 에이전트 스킬 — 숫자·기호·영문을 문맥에 맞게 읽는 법으로 변환 | **5** | — |
+| [**korean-tts-skill**](https://github.com/ko9ma7/korean-tts-skill) | 한국어 영상 원고를 화면 자막과 TTS 대본으로 나눠주는 AI 에이전트 스킬 — 숫자·기호·영문을 문맥에 맞게 읽는 법으로 변환 | **6** | — |
 | [**Navercafe_Auto_comment-EX**](https://github.com/ko9ma7/Navercafe_Auto_comment-EX) | 네이버카페에 댓글을 자동으로 달아주는 매크로 프로그램. | **3** | — |
 | [**Kingshot-Atlas**](https://github.com/ko9ma7/Kingshot-Atlas) | Kingshot Atlas - Kingdom Database | **3** | — |
 
